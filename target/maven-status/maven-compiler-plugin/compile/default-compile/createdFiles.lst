@@ -1,0 +1,10 @@
+com\taskmaster\api\dto\TaskResponseDto.class
+com\taskmaster\api\dto\TaskRequestDto.class
+com\taskmaster\api\service\TaskService.class
+com\taskmaster\api\entity\Task.class
+com\taskmaster\api\controller\TaskController.class
+com\taskmaster\api\TaskmasterApplication.class
+com\taskmaster\api\exception\GlobalExceptionHandler.class
+com\taskmaster\api\exception\TaskNotFoundException.class
+com\taskmaster\api\repository\TaskRepository.class
+com\taskmaster\api\dto\ErrorResponseDto.class

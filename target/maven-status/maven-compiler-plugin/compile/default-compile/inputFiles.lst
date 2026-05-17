@@ -1,0 +1,10 @@
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\controller\TaskController.java
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\dto\ErrorResponseDto.java
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\dto\TaskRequestDto.java
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\dto\TaskResponseDto.java
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\entity\Task.java
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\exception\GlobalExceptionHandler.java
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\exception\TaskNotFoundException.java
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\repository\TaskRepository.java
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\service\TaskService.java
+C:\Projetos\taskmaster\src\main\java\com\taskmaster\api\TaskmasterApplication.java
